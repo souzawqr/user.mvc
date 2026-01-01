@@ -1,0 +1,6 @@
+@metadata.Api_HostAddress = http://localhost:5116
+
+GET {{metadata.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
